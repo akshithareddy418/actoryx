@@ -1,0 +1,9 @@
+Date,Building,Consumption_kWh,Solar_kWh
+2026-12-01,Engineering Block,650,120
+2026-12-01,Library,350,80
+2026-12-01,Computer Lab,500,100
+2026-12-01,Hostel,800,150
+2026-12-02,Engineering Block,680,130
+2026-12-02,Library,370,85
+2026-12-02,Computer Lab,520,110
+2026-12-02,Hostel,820,160
